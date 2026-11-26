@@ -7,6 +7,7 @@ Team: Jean De La Croix Niyonkuru and Chadia Ingabire, University of Rwanda
 
 - **Live app:** https://isarura.streamlit.app/
 - **Demo Video:** https://drive.google.com/file/d/1ULItxu1M48cKSPklcR2LaRvEaIeUCA2b/view?usp=sharing
+- **Student cards:** [Jean De La Croix Niyonkuru](docs/student_cards/Niyonkuru_Jean_De_La_Croix_student_card.pdf) · [Chadia Ingabire](docs/student_cards/Ingabire_Chadia_student_card.pdf)
 
 
 ---
